@@ -1,0 +1,745 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to an undefined method Magento\\Framework\\View\\Element\\BlockInterface\:\:setTemplate\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Block/System/Config/TpayPaymentFieldset.php
+
+		-
+			message: '#^Parameter \$element of method Tpay\\Magento2\\Block\\System\\Config\\TpayPaymentFieldset\:\:_getHeaderCommentHtml\(\) has invalid type Magento\\Config\\Block\\System\\Config\\Form\\AbstractElement\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Block/System/Config/TpayPaymentFieldset.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Framework\\Data\\Form\\Element\\AbstractElement\:\:unsScope\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Block/System/Config/Warning.php
+
+		-
+			message: '#^Parameter \$context of method Tpay\\Magento2\\Block\\System\\Config\\Warning\:\:__construct\(\) has invalid type Magento\\Config\\Block\\System\\Config\\Form\\Context\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Block/System/Config/Warning.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getLastRealOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:unsQuoteId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Cannot cast array\<string\> to string\.$#'
+			identifier: cast.string
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Expression on left side of \?\? is not nullable\.$#'
+			identifier: nullCoalesce.expr
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getAdditionalInformation\(\) invoked with 1 parameter, 0 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Parameter \#1 \$orderId of method Tpay\\Magento2\\Service\\TpayService\:\:getOrderById\(\) expects string, int\<min, \-1\>\|int\<1, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Tpay/CardPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getLastRealOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Create.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Create.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:getTpayFormData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Create.php
+
+		-
+			message: '#^Parameter \#1 \$customerId of method Tpay\\Magento2\\Controller\\Tpay\\Create\:\:buildBlikAlias\(\) expects string, int\<min, \-1\>\|int\<1, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Tpay/Create.php
+
+		-
+			message: '#^Parameter \#1 \$message of method Magento\\Framework\\Message\\ManagerInterface\:\:addWarningMessage\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Tpay/Error.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getLastRealOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Redirect.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Redirect.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:setLastOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Retry.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:setLastQuoteId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Retry.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:setLastRealOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Retry.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:setLastSuccessQuoteId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Controller/Tpay/Retry.php
+
+		-
+			message: '#^Expression on left side of \?\? is not nullable\.$#'
+			identifier: nullCoalesce.expr
+			count: 1
+			path: Controller/Tpay/Status.php
+
+		-
+			message: '#^Method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getAdditionalInformation\(\) invoked with 1 parameter, 0 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: Controller/Tpay/Status.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class Magento\\Store\\Api\\Data\\StoreInterface\.$#'
+			identifier: class.notFound
+			count: 2
+			path: Cron/CancelOverdue.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:delete\(\) expects Magento\\Framework\\Model\\AbstractModel, Tpay\\Magento2\\Api\\Data\\AliasInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/AliasRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, Tpay\\Magento2\\Api\\Data\\AliasInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/AliasRepository.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Model/ApiFacade/CardTransaction/CardOpen.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:setData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/CardTransaction/CardOpen.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:getTpayFormData\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Model/ApiFacade/CardTransaction/CardOpen.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/CardTransaction/CardOrigin.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:getTpayFormData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/CardTransaction/CardOrigin.php
+
+		-
+			message: '#^Parameter \#1 \$data of method Tpay\\OriginApi\\PaymentOptions\\CardOptions\:\:setCardData\(\) expects string, null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/ApiFacade/CardTransaction/CardOrigin.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class Magento\\Store\\Api\\Data\\StoreInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/ApiFacade/OpenApi.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Payment\\Model\\InfoInterface\:\:getOrder\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Model/ApiFacade/Refund/RefundApiFacade.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Payment\\Model\\InfoInterface\:\:getParentTransactionId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/Refund/RefundApiFacade.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Payment\\Model\\InfoInterface\:\:getParentTransactionId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/Refund/RefundOriginApi.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayConfigInterface\:\:getCardImageUrl\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Model/ApiFacade/TpayConfig/ConfigOpen.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:getCheckoutCustomerId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/TpayConfig/ConfigOpen.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:getCheckoutTotal\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/TpayConfig/ConfigOpen.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayConfigInterface\:\:getCardImageUrl\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/TpayConfig/ConfigOrigin.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:getCheckoutCustomerId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/ApiFacade/TpayConfig/ConfigOrigin.php
+
+		-
+			message: '#^Call to method getCode\(\) on an unknown class Magento\\Store\\Api\\Data\\StoreInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/ApiFacade/Transaction/TransactionApiFacade.php
+
+		-
+			message: '#^Parameter \$context of method Tpay\\Magento2\\Model\\Config\\Source\\VersionInfo\:\:__construct\(\) has invalid type Magento\\Config\\Block\\System\\Config\\Form\\Context\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/Config/Source/VersionInfo.php
+
+		-
+			message: '#^Call to method getBaseGrandTotal\(\) on an unknown class Magento\\Checkout\\Model\\Quote\.$#'
+			identifier: class.notFound
+			count: 2
+			path: Model/ConstraintValidator.php
+
+		-
+			message: '#^Call to an undefined method Laminas\\Http\\PhpEnvironment\\Request\:\:getHeader\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\TpayInterface\:\:isAvailable\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Call to method getBaseGrandTotal\(\) on an unknown class Magento\\Checkout\\Model\\Quote\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Call to method getBillingAddress\(\) on an unknown class Magento\\Checkout\\Model\\Quote\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Call to method setCode\(\) on an unknown class Magento\\Payment\\Helper\\MethodInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Call to method setTitle\(\) on an unknown class Magento\\Payment\\Helper\\MethodInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Method Tpay\\Magento2\\Model\\MethodListPlugin\:\:getMethodInstance\(\) should return Magento\\Payment\\Model\\MethodInterface but returns Magento\\Payment\\Helper\\MethodInterface\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/MethodListPlugin.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getLastRealOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Payment\\Model\\InfoInterface\:\:getParentTransactionId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Payment\\Model\\InfoInterface\:\:setTransactionId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Quote\\Api\\Data\\CartInterface\:\:getBaseGrandTotal\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderAddressInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 9
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Call to method getBaseGrandTotal\(\) on an unknown class Magento\\Checkout\\Model\\Quote\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Method Tpay\\Magento2\\Model\\TpayPayment\:\:getCheckoutCustomerId\(\) should return string\|null but returns int\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Method Tpay\\Magento2\\Model\\TpayPayment\:\:getCustomerId\(\) should return string but returns int\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Method Tpay\\Magento2\\Model\\TpayPayment\:\:isCustomerGuest\(\) should return bool but returns int\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \#2 \$value of method Magento\\Payment\\Model\\InfoInterface\:\:setAdditionalInformation\(\) expects string\|null, bool given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$commandExecutor of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\CommandManagerInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$commandPool of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\CommandPoolInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$data of method Tpay\\Magento2\\Model\\TpayPayment\:\:assignData\(\) has invalid type Magento\\Payment\\Model\\Method\\DataObject\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$eventManager of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\ManagerInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$logger of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\LoggerInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$paymentDataObjectFactory of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\PaymentDataObjectFactory\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$quote of method Tpay\\Magento2\\Model\\TpayPayment\:\:isAvailable\(\) has invalid type Magento\\Payment\\Model\\CartInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$validatorPool of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\ValidatorPoolInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Parameter \$valueHandlerPool of method Tpay\\Magento2\\Model\\TpayPayment\:\:__construct\(\) has invalid type Magento\\Payment\\Model\\Method\\ValueHandlerPoolInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Model/TpayPayment.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Framework\\App\\RequestInterface\:\:getPost\(\)\.$#'
+			identifier: method.notFound
+			count: 3
+			path: Notification/NotificationProcessor.php
+
+		-
+			message: '#^Call to function is_array\(\) with array will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Notification/NotificationProcessor.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class Magento\\Store\\Api\\Data\\StoreInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Notification/NotificationProcessor.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Notification/Strategy/CardNotificationProcessor.php
+
+		-
+			message: '#^Call to function is_scalar\(\) with float\|int will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Notification/Strategy/DefaultNotificationProcessor.php
+
+		-
+			message: '#^Call to function is_scalar\(\) with string will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Notification/Strategy/DefaultNotificationProcessor.php
+
+		-
+			message: '#^Call to function is_string\(\) with non\-empty\-string will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Notification/Strategy/DefaultNotificationProcessor.php
+
+		-
+			message: '#^Call to function is_string\(\) with string will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Notification/Strategy/DefaultNotificationProcessor.php
+
+		-
+			message: '#^Right side of && is always true\.$#'
+			identifier: booleanAnd.rightAlwaysTrue
+			count: 1
+			path: Notification/Strategy/DefaultNotificationProcessor.php
+
+		-
+			message: '#^Ternary operator condition is always true\.$#'
+			identifier: ternary.alwaysTrue
+			count: 2
+			path: Notification/Strategy/DefaultNotificationProcessor.php
+
+		-
+			message: '#^Call to method getData\(\) on an unknown class Magento\\Framework\\Event\\Event\.$#'
+			identifier: class.notFound
+			count: 2
+			path: Observer/CardDataQuoteSubmit.php
+
+		-
+			message: '#^Call to method getName\(\) on an unknown class Magento\\Framework\\Event\\Event\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Observer/CardDataQuoteSubmit.php
+
+		-
+			message: '#^Call to method getData\(\) on an unknown class Magento\\Framework\\Event\\Event\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Observer/OrderCancel.php
+
+		-
+			message: '#^Method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getAdditionalInformation\(\) invoked with 1 parameter, 0 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: Observer/OrderCancel.php
+
+		-
+			message: '#^Parameter \#1 \$transactionId of method Tpay\\Magento2\\Model\\ApiFacade\\OpenApi\:\:cancel\(\) expects string, array\<string\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Observer/OrderCancel.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Block\\Adminhtml\\Order\\View\:\:addButton\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Plugin/AddSendReminderButtonInOrderView.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between null and Magento\\Sales\\Model\\Order will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: Plugin/AddSendReminderButtonInOrderView.php
+
+		-
+			message: '#^Call to method getBaseCurrencyCode\(\) on an unknown class Magento\\Store\\Api\\Data\\StoreInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Provider/ConfigurationProvider.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getTpayCardData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/CardDataStore.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:setTpayCardData\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Service/CardDataStore.php
+
+		-
+			message: '#^Parameter \#1 \$payment of method Tpay\\Magento2\\Service\\CardDataStore\:\:strip\(\) expects Magento\\Payment\\Model\\InfoInterface, Magento\\Sales\\Api\\Data\\OrderPaymentInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Service/CardDataStore.php
+
+		-
+			message: '#^Parameter \#2 \$value of method Magento\\Payment\\Model\\InfoInterface\:\:setAdditionalInformation\(\) expects string\|null, true given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Service/CardDataStore.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:addCommentToStatusHistory\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/ReminderService.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getCustomerName\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Service/ReminderService.php
+
+		-
+			message: '#^Call to method sendMessage\(\) on an unknown class Magento\\Framework\\Mail\\Template\\TransportInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/ReminderService.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between null and array\<string\> will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: Service/ReminderService.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\Data\\AliasInterface\:\:getId\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Service/TpayAliasService.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:canInvoice\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:registerCaptureNotification\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:setTransactionAdditionalInfo\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:setTransactionId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Call to method setIsCustomerNotified\(\) on an unknown class Magento\\Sales\\Model\\OrderStatusHistoryInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Call to method setParentId\(\) on an unknown class Magento\\Sales\\Model\\OrderStatusHistoryInterface\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getAdditionalInformation\(\) invoked with 1 parameter, 0 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:setAdditionalInformation\(\) invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 2
+			path: Service/TpayService.php
+
+		-
+			message: '#^Parameter \#1 \$additionalInformation of method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:setAdditionalInformation\(\) expects array\<string\>, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Service/TpayService.php
+
+		-
+			message: '#^Parameter \#1 \$entity of method Magento\\Sales\\Api\\OrderStatusHistoryRepositoryInterface\:\:save\(\) expects Magento\\Sales\\Api\\Data\\OrderStatusHistoryInterface, Magento\\Sales\\Model\\OrderStatusHistoryInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Service/TpayService.php
+
+		-
+			message: '#^Call to an undefined method Tpay\\Magento2\\Api\\Data\\TokensInterface\:\:getId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Service/TpayTokensService.php
+
+		-
+			message: '#^Call to method getCliAuth\(\) on an unknown class Magento\\Framework\\Data\\DataObject\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayTokensService.php
+
+		-
+			message: '#^Call to method getCrc\(\) on an unknown class Magento\\Framework\\Data\\DataObject\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayTokensService.php
+
+		-
+			message: '#^Call to method getId\(\) on an unknown class Magento\\Framework\\Data\\DataObject\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayTokensService.php
+
+		-
+			message: '#^Call to method getShortCode\(\) on an unknown class Magento\\Framework\\Data\\DataObject\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayTokensService.php
+
+		-
+			message: '#^Call to method getVendor\(\) on an unknown class Magento\\Framework\\Data\\DataObject\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Service/TpayTokensService.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getLastRealOrderId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Validator/OrderOwnership.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\<string\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Validator/OrderOwnership.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\<string\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Validator/OrderPaymentState.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:getTpayRedirectTokens\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Validator/PaymentRedirectToken.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Checkout\\Model\\Session\:\:setTpayRedirectTokens\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Validator/PaymentRedirectToken.php
+
+		-
+			message: '#^Call to function is_string\(\) with string will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Validator/PaymentRedirectToken.php
+
+		-
+			message: '#^Method Magento\\Sales\\Api\\Data\\OrderPaymentInterface\:\:getAdditionalInformation\(\) invoked with 1 parameter, 0 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: ViewModel/Checkout/Success.php
+
+		-
+			message: '#^Method Tpay\\Magento2\\ViewModel\\Checkout\\Success\:\:getOrderId\(\) should return string but returns int\.$#'
+			identifier: return.type
+			count: 1
+			path: ViewModel/Checkout/Success.php
+
+		-
+			message: '#^Parameter \#1 \$paymentId of method Tpay\\Magento2\\Model\\ApiFacade\\Transaction\\TransactionApiFacade\:\:getStatus\(\) expects string, array\<string\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ViewModel/Checkout/Success.php
+
+		-
+			message: '#^Property Tpay\\Magento2\\ViewModel\\Checkout\\Success\:\:\$paymentId \(string\) does not accept array\<string\>\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ViewModel/Checkout/Success.php

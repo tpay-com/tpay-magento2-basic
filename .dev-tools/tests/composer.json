@@ -1,0 +1,51 @@
+{
+    "name": "tpay/magento2-unit-tests",
+    "description": "Unit test harness of the module (CI only, not part of the package): the module from this checkout + Magento framework packages from the public Mage-OS mirror",
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../..",
+            "options": {
+                "symlink": true,
+                "versions": {
+                    "tpay/magento2": "dev-ci"
+                }
+            }
+        },
+        {
+            "type": "composer",
+            "url": "https://mirror.mage-os.org/",
+            "only": [
+                "magento/*"
+            ]
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "tpay-com/tpay-openapi-php": "^3.0",
+        "tpay-com/tpay-php": "^3.0",
+        "tpay/magento2": "dev-ci",
+        "magento/framework": "*",
+        "magento/module-checkout": "*",
+        "magento/module-csp": "*",
+        "magento/module-customer": "*",
+        "magento/module-payment": "*",
+        "magento/module-quote": "*",
+        "magento/module-sales": "*",
+        "magento/module-store": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "config": {
+        "allow-plugins": false,
+        "audit": {
+            "abandoned": "ignore",
+            "block-insecure": false
+        },
+        "sort-packages": true
+    }
+}

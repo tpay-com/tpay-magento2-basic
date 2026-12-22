@@ -1,0 +1,64 @@
+name: Static code analysis
+
+on: [push]
+
+permissions:
+  contents: read
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+        with:
+          persist-credentials: false
+
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: 8.2
+          extensions: none, bcmath, curl, dom, fileinfo, gd, iconv, intl, mbstring, pdo_mysql, simplexml, soap, sockets, tokenizer, xsl, xmlwriter, zip
+          coverage: none
+
+      - run: composer validate --strict
+
+      - run: composer install
+
+      - run: composer cs:lint
+
+      - run: composer cs:fixer
+
+      - run: composer cs:sniffer
+
+      - run: composer cs:phpstan
+
+      - run: composer cs:psalm -- --no-progress --shepherd
+
+  magento-coding-standard:
+    name: Magento coding standard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+        with:
+          persist-credentials: false
+
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: 8.2
+          coverage: none
+
+      # Installed outside the checkout; its post-install script registers the Magento2 standard in phpcs.
+      - name: Install Magento coding standard
+        run: composer create-project --no-interaction --no-progress --no-dev magento/magento-coding-standard:42 "$RUNNER_TEMP/magento-coding-standard"
+
+      # Errors only: the warnings (mostly missing docblocks, PSR-2 style multi-line conditions) contradict
+      # the Tpay php-cs-fixer rules and the PSR-12 phpcs check of the analyse job.
+      - name: Magento coding standard
+        run: >-
+          "$RUNNER_TEMP/magento-coding-standard/vendor/bin/phpcs"
+          --standard=Magento2
+          --extensions=php,phtml,graphqls
+          --warning-severity=0
+          --ignore='*/vendor/*,*/.dev-tools/*'
+          --report-width=150
+          -s
+          .

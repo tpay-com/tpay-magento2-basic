@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <payment>
+            <Tpay_Magento2>
+                <order_status>pending_payment</order_status>
+                <active>1</active>
+                <model>Tpay\Magento2\Model\TpayPayment</model>
+                <title>tpay.com - szybkie płatności online</title>
+                <allowspecific>0</allowspecific>
+                <blik_level_zero>0</blik_level_zero>
+                <min_order_total>0.01</min_order_total>
+                <is_gateway>1</is_gateway>
+                <can_use_checkout>1</can_use_checkout>
+                <can_authorize>0</can_authorize>
+                <can_capture>0</can_capture>
+                <can_refund>1</can_refund>
+                <can_void>0</can_void>
+                <can_cancel>1</can_cancel>
+                <currency>PLN</currency>
+                <use_sandbox>0</use_sandbox>
+                <can_refund_partial_per_invoice>1</can_refund_partial_per_invoice>
+            </Tpay_Magento2>
+            <tpaycom_magento2basic>
+                <general_settings>
+                    <security_code backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                </general_settings>
+                <openapi_settings>
+                    <open_api_password backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                </openapi_settings>
+                <originapi_settings>
+                    <api_key_tpay backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                    <api_password backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                </originapi_settings>
+                <cardpayment_settings>
+                    <cardpayment_originapi_settings>
+                        <verification_code backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                        <card_api_key_tpay backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                        <card_api_password backend_model="Magento\Config\Model\Config\Backend\Encrypted" />
+                    </cardpayment_originapi_settings>
+                </cardpayment_settings>
+                <cancel>
+                    <days>30</days>
+                </cancel>
+            </tpaycom_magento2basic>
+        </payment>
+    </default>
+</config>

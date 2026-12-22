@@ -1,0 +1,62 @@
+name: Create release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version to create (X.Y.Z)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  create_release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # create tag + GitHub release
+    env:
+      # Only ever referenced as quoted "$RELEASE_VERSION" in scripts.
+      RELEASE_VERSION: ${{ inputs.version }}
+
+    steps:
+      - name: Validate version
+        run: |
+          if [[ ! "$RELEASE_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Invalid version (expected X.Y.Z)"
+            exit 1
+          fi
+
+      - name: Checkout source
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+        with:
+          persist-credentials: false
+
+      - name: Check .version
+        run: |
+          count="$(grep -cF -- "$RELEASE_VERSION" .version || true)"
+          if [ "$count" != 1 ]; then
+            echo "::error::Version not found exactly once in .version"
+            exit 1
+          fi
+
+      - name: Check Changelog
+        run: |
+          count="$(grep -cF -- "$RELEASE_VERSION" CHANGELOG.MD || true)"
+          if [ "$count" != 1 ]; then
+            echo "::error::Version not found exactly once in CHANGELOG.MD"
+            exit 1
+          fi
+
+      - run: git archive --output=tpay-magento2-basic.zip HEAD
+
+      - name: Create Github release
+        uses: ncipollo/release-action@339a81892b84b4eeb0f6e744e4574d79d0d9b8dd # v1
+        with:
+          tag: ${{ env.RELEASE_VERSION }}
+          name: "v${{ env.RELEASE_VERSION }}"
+          # Tag the exact commit the artifact was built from.
+          commit: ${{ github.sha }}
+          generateReleaseNotes: true
+          artifacts: tpay-magento2-basic.zip

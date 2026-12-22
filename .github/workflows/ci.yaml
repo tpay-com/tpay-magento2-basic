@@ -1,0 +1,74 @@
+name: Continuous integration
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint PHP ${{ matrix.php-version }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # composer.json still says PHP >= 7.1, but the code already needs PHP 8 (e.g. trailing comma in the
+        # parameter list of Setup/Patch/Data/InstallOrderStatus.php) and Magento 2.4.7+ (Magento\Csp\Helper\CspNonceProvider).
+        php-version: ['8.1', '8.2', '8.3', '8.4']
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+        with:
+          persist-credentials: false
+
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: ${{ matrix.php-version }}
+          coverage: none
+          tools: none
+
+      # Module code only (tests and dev tools are checked by the tests job / sca.yaml).
+      - name: Syntax check
+        run: find . -name '*.php' -not -path './Test/*' -not -path './.dev-tools/*' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l > /dev/null
+
+  tests:
+    name: Tests PHP ${{ matrix.php-version }}
+    strategy:
+      fail-fast: false
+      matrix:
+        php-version: ['8.1', '8.3', '8.4']
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .dev-tools/tests
+
+    steps:
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+        with:
+          persist-credentials: false
+
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: ${{ matrix.php-version }}
+          extensions: bcmath, curl, dom, gd, intl, mbstring, openssl, soap, sodium, xsl, zip
+          coverage: none
+
+      - id: composer-cache
+        shell: bash
+        run: echo "dir=$(composer config cache-dir)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@6f8efc29b200d32929f49075959781ed54ec270c # v3
+        with:
+          path: ${{ steps.composer-cache.outputs.dir }}
+          key: ${{ runner.os }}-php${{ matrix.php-version }}-composer-${{ hashFiles('composer.json', '.dev-tools/tests/composer.json') }}
+          restore-keys: ${{ runner.os }}-php${{ matrix.php-version }}-composer-
+
+      # The module (this checkout, path repository) with the Tpay SDK versions allowed by its composer.json and the
+      # Magento framework from the public Mage-OS mirror. No credentials needed.
+      - name: Install test harness
+        run: composer update --no-interaction --no-progress --ignore-platform-req='ext-*'
+
+      - name: PHPUnit
+        run: vendor/bin/phpunit

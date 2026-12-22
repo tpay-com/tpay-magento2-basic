@@ -1,0 +1,18 @@
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="controller_action_predispatch">
+        <observer name="tpay_magento2_loggers" instance="Tpay\Magento2\Observer\LoggerInjectObserver" shared="false" />
+    </event>
+    <event name="admin_system_config_save">
+        <observer name="tpay_connection_cache_flush" instance="Tpay\Magento2\Observer\FlushConnectionCache"/>
+    </event>
+    <event name="sales_model_service_quote_submit_before">
+        <observer name="tpay_card_data_quote_submit" instance="Tpay\Magento2\Observer\CardDataQuoteSubmit" />
+    </event>
+    <event name="sales_model_service_quote_submit_success">
+        <observer name="tpay_card_data_quote_submit" instance="Tpay\Magento2\Observer\CardDataQuoteSubmit" />
+    </event>
+    <event name="order_cancel_after">
+        <observer name="tpay_sales_order_cancel_after" instance="Tpay\Magento2\Observer\OrderCancel" />
+    </event>
+</config>
